@@ -48,7 +48,7 @@ updates: []
 
 In an essay published on 30 November, Anthropic chief executive Dario Amodei said the company has pushed back pretraining of its next model, the first and largest training stage, from November to January, a delay of at least six weeks, and will extend it if safety progress isn't good enough by then ([TechCrunch](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/); [AP via Yahoo Finance](https://ca.finance.yahoo.com/news/anthropic-delays-training-latest-ai-220531259.html); [PYMNTS](https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-postpones-new-ai-model-to-make-safety-enhancements/)). The aim is to improve security around the model's weights and the quality of its alignment; all three reports say it was not a response to any specific incident. TechCrunch says more than 100 technical staff are moving to alignment, security and safeguards work; PYMNTS says "dozens".
 
-Amodei also set out proposals for law, building on a September essay. TechCrunch lists them: a government agency able to block training or release of models past certain capability levels until safety catches up; mandatory risk assessments and testing by government or licensed third parties; outside evaluators embedded inside AI companies; and a 60 to 90 day wait before a much more capable model may be used to build the next one. Anthropic says it will start with a two-week wait of its own. Critics quoted by TechCrunch point to Anthropic's past lobbying against stronger state laws and doubt it will back binding rules.
+Amodei also set out proposals for law, building on a September essay. TechCrunch lists them: a government agency able to block training or release of models past certain capability levels until safety catches up; mandatory risk assessments and testing by government or licensed third parties; outside evaluators embedded inside AI companies; and a 60 to 90 day wait before a much more capable model may be used to build the next one. Anthropic says it will start with a two-week wait of its own. A policy researcher quoted by TechCrunch points to Anthropic's past lobbying against stronger state laws and doubts it will back binding rules.
 
 ```
   Amodei's proposed "speed limit" on AI improving AI
@@ -62,7 +62,7 @@ Amodei also set out proposals for law, building on a September essay. TechCrunch
             only then use model N to help build model N+1
 ```
 
-**Why it matters:** the biggest risk Amodei names is AI speeding up its own development faster than people can check it, the same pattern this week's maths proofs show in miniature. A lab choosing to slow down is unusual, and doing it weeks after listing means public shareholders now carry that choice. Whether rules like these become law, and whether rivals follow, will decide if one company's pause changes anything.
+**Why it matters:** one risk Amodei's proposals target is AI speeding up its own development faster than people can check it, the same pattern this week's maths proofs show in miniature. A lab choosing to slow down is unusual, and doing it weeks after listing means public shareholders now carry that choice. Whether rules like these become law, and whether rivals follow, will decide if one company's pause changes anything.
 
 ### Anthropic's shares jumped 16% as stocks ended a weak November
 <span class="meta">Products & companies</span>
