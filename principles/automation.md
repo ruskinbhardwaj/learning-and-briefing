@@ -11,7 +11,7 @@ Runs every weekday morning. Each run:
 3. Picks three to seven items that pass the editorial bar, most important first. A quiet day gets a short briefing; it never pads.
 4. Writes `_posts/YYYY-MM-DD-morning-briefing.md` from [templates/morning.md](templates/morning.md).
 5. Runs the pre-publish checklist in [editorial.md](editorial.md) and builds the site.
-6. Opens a pull request titled "Morning briefing: D Month YYYY" and requests Addy's review. It is never merged automatically: Addy reviews and merges it.
+6. Opens a pull request titled "Morning briefing: D Month YYYY", assigned to Addy, and merges it into `main` once the build check passes, which publishes it to the site. If the build fails, it fixes the cause and pushes again; it never merges a red build. Addy reads the briefing on the site and sends edits or questions per [feedback.md](feedback.md). (Changed on 17 December 2026 at Addy's request; until then each briefing waited for Addy to merge it.)
 7. Notes any item that deserves its own Briefing as an `article-request` issue.
 
 ## Other runs
