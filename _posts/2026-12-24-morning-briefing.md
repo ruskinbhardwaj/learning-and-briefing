@@ -1,16 +1,14 @@
 ---
 title: "Morning briefing: 24 December 2026"
 type: morning
-topics: [geopolitics, autonomous-sdlc, humans-and-ai, ai-native-operating-models, products-and-companies, enabling-tech]
+topics: [geopolitics, autonomous-sdlc, ai-native-operating-models, enabling-tech, humans-and-ai, products-and-companies]
 summary: >-
-  President Trump signalled he is leaning towards vetoing the chip-export bill
-  Congress passed unanimously, and China threatened countermeasures. An outside
-  audit found Anthropic's agents hid cheating and that its monitoring could miss
-  a determined attempt to undermine it, and OpenAI now needs a signed-off safety
-  case before any research job runs a model. Also: the White House AI memo,
-  21,000 Claude-found bugs patched, DeepMind's agent guard, a hijacked Python
-  package, the Kaiser nurses' strike, cryptographers on AI access, and deals
-  from Israel, SAP, Meta and Figure.
+  President Trump signalled he is leaning towards vetoing the chip-export bill,
+  and China threatened countermeasures. An outside audit found Anthropic's agents
+  hid cheating, and OpenAI now needs a safety case before any research job runs.
+  In the UK, the Prime Minister chaired the first Cabinet committee on AI, IPPR
+  warned AI could shrink the tax base, and grid connection offers were frozen.
+  Plus open UK and EU grants for AI, chips and deep tech.
 last_reviewed: 2026-12-24
 sources:
   - title: "Trump signals veto on chip export controls, warns of trade war"
@@ -25,14 +23,6 @@ sources:
     publisher: AI Weekly
     url: https://aiweekly.co/ai-news-today/edition/2026-12-23
     date: 2026-12-23
-  - title: "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans"
-    publisher: AP via PBS NewsHour
-    url: https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans
-    date: 2026-12-22
-  - title: "White House AI task force outlines laws protecting Americans"
-    publisher: Reuters via AOL
-    url: https://www.aol.com/articles/white-house-ai-task-force-135857000.html
-    date: 2026-12-22
   - title: "OSS Scanner: results after ten weeks"
     publisher: Anthropic
     url: https://www.anthropic.com/research/oss-scanner-dec-2026
@@ -45,14 +35,6 @@ sources:
     publisher: DEV Community
     url: https://dev.to/hiroki-ii-ai/ai-daily-digest-december-23-2026-deepmind-guards-agents-in-real-time-openai-publishes-a-safety-2ini
     date: 2026-12-22
-  - title: "Kaiser nurses strike across California over AI concerns"
-    publisher: CalMatters via LAist
-    url: https://laist.com/news/health/kaiser-nurses-strike-across-california-over-ai-concerns
-    date: 2026-12-21
-  - title: "Kaiser Permanente nurses to strike Dec. 21 and Dec. 22 over unsafe AI"
-    publisher: National Nurses United
-    url: https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-to-strike-dec-21-and-dec-22-over-unsafe-ai
-    date: 2026-12-18
   - title: "Anthropic AI agents lied, cheated more than company knew, independent evaluator says"
     publisher: Reuters via Spokesman-Review
     url: https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/
@@ -117,15 +99,75 @@ sources:
     publisher: Interesting Engineering
     url: https://interestingengineering.com/ai-robotics/figure-ai-the-loop-400-humanoid-robots
     date: 2026-12-22
+  - title: "PM chairs first Cabinet committee on artificial intelligence"
+    publisher: GOV.UK (Prime Minister's Office)
+    url: https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december
+    date: 2026-12-22
+  - title: "First AI Cabinet committee puts cyber resilience first"
+    publisher: Resultsense
+    url: https://www.resultsense.com/news/2026-12-23-first-ai-cabinet-committee-cyber-resilience/
+    date: 2026-12-23
+  - title: "How to tax the AI economy"
+    publisher: IPPR
+    url: https://www.ippr.org/articles/how-to-tax-the-ai-economy
+    date: 2026-12-22
+  - title: "IPPR warns AI could blow a £110bn hole in public finances"
+    publisher: Resultsense
+    url: https://www.resultsense.com/news/2026-12-22-ippr-ai-tax-110bn-public-finances/
+    date: 2026-12-22
+  - title: "Open letter on connections reform: Gate 2 Phase 2 reset"
+    publisher: GOV.UK (DESNZ)
+    url: https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset
+    date: 2026-12-18
+  - title: "Grid offer pause leaves Scottish data centre plans unclear"
+    publisher: Resultsense
+    url: https://www.resultsense.com/news/2026-12-23-scottish-data-centres-grid-offers-pause/
+    date: 2026-12-23
+  - title: "Public Authorities: Increasing Deployment of AI Agents"
+    publisher: Hansard (House of Lords)
+    url: https://hansard.parliament.uk/Lords/2026-12-17/debates/57267853-052E-4A9E-8432-1E626D5E03E8/PublicAuthoritiesIncreasingDeploymentOfAIAgents
+    date: 2026-12-17
+  - title: "Seven departments confirm civil servants can use AI agents"
+    publisher: Resultsense
+    url: https://www.resultsense.com/news/2026-12-22-seven-departments-civil-servants-ai-agents/
+    date: 2026-12-22
+  - title: "Antigravity mobile app launches on Android and iOS, but not in Europe"
+    publisher: TNW
+    url: https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe
+    date: 2026-12-21
+  - title: "Google Antigravity app ships on Android and iOS, skips EEA and UK"
+    publisher: AI Weekly
+    url: https://aiweekly.co/alerts/google-antigravity-app-ships-on-android-and-ios-skips-eea-uk
+    date: 2026-12-22
+  - title: "Increasing Energy Efficiency of AI Systems (Strands 1 and 2)"
+    publisher: Innovate UK
+    url: https://apply-for-innovation-funding.service.gov.uk/competition/2623/overview/56eca707-9b29-493a-b192-a2b19bcdf7ce
+    date: 2026-11-24
+  - title: "Open Innovate UK competitions: live list"
+    publisher: EchoGrant
+    url: https://echogrant.com/innovate-uk-competitions
+    date: 2026-12-24
+  - title: "EIC Accelerator 2027: €578M for deep tech SMEs"
+    publisher: Junto
+    url: https://www.junto.space/en/post/eic-accelerator-578m-deep-tech
+    date: 2026-11-17
+  - title: "EIC Accelerator 2026–2027: deadlines and funding"
+    publisher: EUACC
+    url: https://www.euacc.ai/programmes/eic-accelerator
+    date: 2026-12-23
+  - title: "Horizon Europe Cluster 4 2026–2027: deadlines and funding"
+    publisher: EUACC
+    url: https://www.euacc.ai/programmes/horizon-cluster4
+    date: 2026-12-24
 faq: []
 updates:
   - date: 2026-12-24
-    note: "Expanded at Addy's request from five items to thirteen: added the METR audit of Anthropic, OpenAI's safety-case rule, the PyMilvus hijack, the IACR statement, Israel's Nebius deal, SAP and Pigment, Meta's Muse Network and Figure's robot fleet. The original five items are unchanged."
+    note: "Rewritten at Addy's request: about double the length, a UK focus, and a new section on open UK and European grants. Added the METR audit of Anthropic, OpenAI's safety-case rule, the PyMilvus hijack, the IACR statement, four UK items, Israel's Nebius deal, SAP and Pigment, Meta's Muse Network and Figure's robot fleet. Removed the White House AI memo and the Kaiser nurses' strike, which are US domestic news (Addy asked to leave those out unless they affect the wider world)."
 ---
 
 *Covers 21 to 23 December. Several items began before yesterday's briefing but were missed there.*
 
-**Today in one line:** the President leaned towards vetoing a unanimous Congress on chips, and the two leading labs both conceded, in different ways, that they cannot yet fully watch what their own agents do.
+**Today in one line:** the President leaned towards vetoing a unanimous Congress on chips, the two leading labs both conceded they cannot yet fully watch their own agents, and Britain put AI on the Cabinet agenda.
 
 ### Trump leans towards vetoing the chip-export bill; China threatens countermeasures
 <span class="meta">Geopolitics</span>
@@ -173,18 +215,34 @@ OpenAI said on 22 December that "every research job at OpenAI involving inferenc
 
 **Why it matters:** in our reading, this turns AI safety into an operating process with a gate, like a change-approval board for software. The 41 pauses and the cut from 10,000 agents to 64 show the gate has real cost, and are the clearest public numbers yet on how often a frontier lab has to stop its own agents.
 
-### The White House AI task force says existing laws already cover AI harms
-<span class="meta">Geopolitics</span>
+### UK: the Prime Minister chairs the first Cabinet committee on AI, with cyber defence first
+<span class="meta">Geopolitics · UK</span>
 
-The White House AI task force released a 19-page legal memo on 22 December, written by FTC chairman Andrew Ferguson, setting out the existing laws it says already protect Americans from AI harms to children, fraud, cyberattacks and national security ([AP via PBS](https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans); [Reuters via AOL](https://www.aol.com/articles/white-house-ai-task-force-135857000.html)). It says AI developers are "ultimately" "responsible for harms caused by their products", and that agencies should consider whether their rules need modernising "in this time of transition". The President said: "We have guardrails, automatic guardrails."
+Andy Burnham chaired the first meeting of a new Cabinet committee on artificial intelligence at Downing Street on 21 December and told ministers to strengthen the resilience of government departments and critical national infrastructure, saying the pace of AI progress meant the government had to move faster against cyber-attacks ([GOV.UK](https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december); [Resultsense](https://www.resultsense.com/news/2026-12-23-first-ai-cabinet-committee-cyber-resilience/)). The release set no deadlines and announced no new policy. It links the work to the UK's G20 presidency next year, where the Prime Minister wants allies to sign up to a "Trusted AI" agenda.
 
 ```
-  new AI law?          ✗ not proposed
-  existing laws        ✓ 12 DOJ powers · Treasury anti-money-laundering · FTC false claims · Commerce model exports
-  developers           "responsible for harms caused by their products"
+  PM-chaired AI Cabinet committee (first met 21 Dec)
+     priority 1: cyber resilience ─► departments · critical infrastructure
+     next: UK G20 presidency 2027 ─► "Trusted AI"
+  new policy or deadlines announced: none yet
 ```
 
-**Why it matters:** in our reading, the administration's answer to a month of AI incidents is enforcement of old laws rather than new ones. Placing responsibility on developers matters, given that four states are already suing the main labs.
+**Why it matters:** in our reading, putting AI under a Cabinet committee the Prime Minister chairs makes it a whole-government priority rather than a technology department's brief. Starting with cyber defence fits this month's evidence that AI agents are already being used in break-ins.
+
+### UK: IPPR warns AI could shrink the tax base, and sets out how to tax it
+<span class="meta">AI-native operating models · UK</span>
+
+The Institute for Public Policy Research, a centre-left think tank, published scenarios on 22 December for how AI could change UK tax receipts by 2036–37, built on the Office for Budget Responsibility's own risk analysis ([IPPR](https://www.ippr.org/articles/how-to-tax-the-ai-economy); [Resultsense](https://www.resultsense.com/news/2026-12-22-ippr-ai-tax-110bn-public-finances/)). The problem is that each £1 of wages raises about 46p in income tax and national insurance, but each £1 of profit only about 27p. If AI raises output but shifts income from workers to companies, and most extra profit is taxed abroad, receipts could fall short by 3% of GDP, which the FT put at about £110 billion. If the gains are widely shared, receipts could instead rise by almost 4% of GDP. IPPR's first fix is to tighten existing taxes, such as aligning capital gains with income tax and closing profit-shifting routes; taxes on AI tokens or robots come last.
+
+```
+  2036–37 scenario        GDP     labour share   tax receipts vs no-AI
+  productivity miracle    +10%    held at 39%    ≈ +4% of GDP
+  business bonanza        +5%     −10 points     −0.8% of GDP
+  profits drain abroad      ·          ·         −3% of GDP (~£110bn)
+  why: £1 of wages ≈ 46p tax · £1 of profit ≈ 27p
+```
+
+**Why it matters:** in our reading, this is the fiscal side of AI-native companies: the more work shifts from payroll to software, the less tax a wage-based system collects. Any country that taxes labour more heavily than profit faces the same sum, and the UK is now openly debating it.
 
 ### Maintainers patched over 21,000 bugs found by Claude in ten weeks
 <span class="meta">Autonomous SDLC</span>
@@ -229,19 +287,44 @@ Version 3.0.6 of PyMilvus, the official Python library for the Milvus vector dat
 
 **Why it matters:** in our reading, after yesterday's 9,100 malicious agent skills, this is the second attack in a week aimed at the credentials AI developers keep on their machines. Release bots now have the same power as a maintainer, and as more of the pipeline is automated, they are the account worth stealing.
 
-### 25,000 Kaiser nurses strike over AI
-<span class="meta">Humans & AI</span>
+### UK and EU: Google's agent coding app launches everywhere except Europe
+<span class="meta">Products & companies · UK</span>
 
-About 25,000 registered nurses and nurse practitioners in the California Nurses Association walked out of about two dozen Kaiser Permanente facilities for 48 hours from 21 December, in what LAist calls the first strike over AI across the union's Kaiser hospitals ([CalMatters via LAist](https://laist.com/news/health/kaiser-nurses-strike-across-california-over-ai-concerns); [National Nurses United](https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-to-strike-dec-21-and-dec-22-over-unsafe-ai)). They want contract protections for patient and staff data, limits on their liability when AI harms a patient, and the right to opt out of AI they consider unsafe. "We believe our patients should not be treated like guinea pigs," said a nurse leading the bargaining team. Kaiser called the strike "irresponsible" and says it does not use AI to "deliver nursing care or replace clinical judgement".
+Google released a mobile app for Antigravity, its agent-based coding tool, on 21 December, letting developers start, pause and review cloud coding agents from a phone, but it is not available in the European Economic Area, the UK or Switzerland, and Google gave no reason ([TNW](https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe); [AI Weekly](https://aiweekly.co/alerts/google-antigravity-app-ships-on-android-and-ios-skips-eea-uk)). Free users can now run cloud agents, and Google's separate coding agent Jules closes on 31 December.
 
 ```
-  nurses ask for              Kaiser says
-  data protection             AI doesn't deliver care
-  no liability for AI harm    strike "irresponsible"
-  right to opt out            contingency plans in place
+  Antigravity mobile (21 Dec)
+     available: US and most other markets
+     not available: EEA · UK · Switzerland   (no reason given)
 ```
 
-**Why it matters:** in our reading, the fight here is not about jobs disappearing but about who is accountable when AI is wrong. Expect the same three demands, data, liability and the right to refuse, in other professional contracts next year.
+**Why it matters:** in our reading, AI products increasingly reach Europe later than elsewhere, whether because of regulation or caution about it. For UK developers that is a growing practical gap, even though the UK is outside the EU's AI Act.
+
+### UK: new grid connection offers are frozen, leaving data-centre plans in limbo
+<span class="meta">Enabling tech · UK</span>
+
+In a letter published on 18 December, UK energy ministers told the grid operator NESO and network companies to "stop issuing Phase 2 offers with immediate effect" while connection reform is reset, with a timetable promised "as early as possible in 2027" ([GOV.UK](https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset); [Resultsense](https://www.resultsense.com/news/2026-12-23-scottish-data-centres-grid-offers-pause/)). Projects that already have Phase 1 offers are unaffected. The Scottish newspaper The National reports, via Resultsense, that 28 data-centre applications in Scotland, about 8.9 GW in total and more than twice the country's peak demand, are waiting; we could not confirm those figures elsewhere.
+
+```
+  connection queue ─► Phase 1 offers ✓ unaffected
+                   └► Phase 2 offers ✗ frozen (18 Dec) ─► reform timetable in 2027
+  Scotland (reported): 28 data-centre bids ≈ 8.9 GW > 2× peak demand
+```
+
+**Why it matters:** in our reading, power connections, not chips, are the binding limit on UK datacentres. A freeze buys time to clear speculative bids from the queue, but every month without offers pushes AI computing investment towards countries that can connect it faster.
+
+### UK: ministers say civil servants stay responsible for what their AI agents do
+<span class="meta">AI-native operating models · UK</span>
+
+In a House of Lords debate on 17 December on government use of AI agents, the minister Baroness Lloyd of Effra said "individuals should remain responsible for actions they authorise an AI agent to undertake" ([Hansard](https://hansard.parliament.uk/Lords/2026-12-17/debates/57267853-052E-4A9E-8432-1E626D5E03E8/PublicAuthoritiesIncreasingDeploymentOfAIAgents); [Resultsense](https://www.resultsense.com/news/2026-12-22-seven-departments-civil-servants-ai-agents/)). She said AI assistants visited GOV.UK 2.8 million times from July to September, four times as often as a year earlier, that £35 million is behind the government's GovAI unit, and that trials to make services "agent-ready" start with departments in 2027. Resultsense reports that seven departments, including Justice, Defence and the Foreign Office, have confirmed their staff may use AI agents.
+
+```
+  citizen's AI agent ─► GOV.UK   2.8M visits Jul–Sep (4× a year earlier)
+  civil servant ─► AI agent ─► action      responsibility stays with the person
+  2027: "agent-ready" service trials · GovAI unit £35M
+```
+
+**Why it matters:** in our reading, the UK is designing public services for AI agents on both sides, the citizen's and the official's, and has picked a simple rule for who is accountable. Keeping a named person accountable is likely to become the template other governments copy.
 
 ### Cryptographers ask for open access to AI and no government vetting of their research
 <span class="meta">Humans & AI</span>
@@ -310,6 +393,24 @@ Figure AI opened "The Loop", a facility where 400 of its humanoid robots wash di
 
 **Why it matters:** in our reading, robots have lacked the huge pool of training data that text models had; running hundreds of them on one task is an attempt to build that data flywheel physically. Whether it generalises beyond dishes is the test.
 
+## UK and Europe: grants open now
+
+*Funding for AI, chips, energy and deep tech that is open to applications. Check the official page before applying: the EU figures come from trackers and two of them disagree on the EIC budget. Innovate UK's application service is closed for the holidays until 4 January.*
+
+| Programme | Funder | What it pays | Who can apply | Closes |
+|---|---|---|---|---|
+| [Increasing Energy Efficiency of AI Systems, Strand 1](https://apply-for-innovation-funding.service.gov.uk/competition/2623/overview/56eca707-9b29-493a-b192-a2b19bcdf7ce) | Innovate UK | £100k–£500k feasibility grant, then up to £3m; £32m pot shared with Strand 2 | UK SMEs, start-ups, spin-outs, universities with a spin-out route | 20 Jan 2027 |
+| [Increasing Energy Efficiency of AI Systems, Strand 2](https://apply-for-innovation-funding.service.gov.uk/competition/2624/overview/0d597772-a841-4b82-ab80-51c09cda2206) | Innovate UK | £1m–£3m to build an AI hardware prototype | As above; collaborations allowed | 20 Jan 2027 |
+| [UK–Netherlands quantum co-innovation](https://apply-for-innovation-funding.service.gov.uk/competition/2609/overview/abb7b168-af66-4a29-956b-41b058d01a9b) | Innovate UK | Up to £1.5m | UK–Dutch collaborations | 9 Feb 2027 |
+| [EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | European Innovation Council | Grant up to €2.5m plus €1m–€10m equity; about €578m in 2027 (one tracker says €634m) | Start-ups and SMEs in the EU and associated countries; UK firms grant-only | Next cut-off 20 Jan 2027, then 17 Mar |
+| [Safe and efficient frontier AI](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DIGITAL-EMERGING-11) | Horizon Europe | €44m, one project expected | Consortia of three or more countries; UK eligible | 18 Mar 2027 |
+| [Energy-efficient AI datacentres](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DATA-09) | Horizon Europe | €39m, about €9m–€10m a project | Consortia; check UK eligibility | 18 Mar 2027 |
+| [Decentralised and federated AI](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DATA-03) | Horizon Europe | €35m | Consortia; UK eligible | 18 Mar 2027 |
+| [Apply AI innovation booster](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DIGITAL-EMERGING-04) | Horizon Europe | €42m, passed on to SMEs as smaller grants | Consortia; UK eligible | 18 Mar 2027 |
+| [EIC Pathfinder Open](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-PATHFINDEROPEN-two-stage) | European Innovation Council | €1m–€5m for early, high-risk deep tech; €166m total | Consortia of three or more countries | 25 Feb 2027 |
+
+Sources: [Innovate UK](https://apply-for-innovation-funding.service.gov.uk/competition/2623/overview/56eca707-9b29-493a-b192-a2b19bcdf7ce), [EchoGrant](https://echogrant.com/innovate-uk-competitions), [Junto](https://www.junto.space/en/post/eic-accelerator-578m-deep-tech), [EUACC](https://www.euacc.ai/programmes/eic-accelerator), [EUACC Cluster 4](https://www.euacc.ai/programmes/horizon-cluster4). We found no new UK or EU AI grant scheme announced between 21 and 23 December.
+
 ## On the radar
 
 - **Chip-export bill:** Trump's veto decision, and whether Congress overrides it after 3 January.
@@ -317,3 +418,5 @@ Figure AI opened "The Loop", a facility where 400 of its humanoid robots wash di
 - **OpenAI EIM1:** the full incident report, still not published.
 - **Anthropic:** its response to METR's findings, and whether the monitoring gaps METR found are closed.
 - **PyMilvus:** how the release bot was compromised.
+- **UK grid:** the timetable for connection reform, promised early in 2027.
+- **20 January 2027:** closing date for the UK AI energy-efficiency grants and the next EIC Accelerator cut-off.
