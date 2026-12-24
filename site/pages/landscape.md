@@ -36,7 +36,7 @@ How the topics fit together. This page is the map; articles are the territory. I
   </div>
   <div class="layer">
     <h3><a href="{{ '/topics/enabling-tech/' | relative_url }}">Enabling tech</a></h3>
-    <p>The physical and protocol base: chips, energy, datacenters, networks, distributed ledgers.</p>
+    <p>The physical and protocol base: chips, energy, datacenters, networks, distributed ledgers, and the open agent protocols (MCP, A2A and the screen and payment protocols), which adoption is stripping back to what rides on HTTP, OAuth and existing systems.</p>
   </div>
 </div>
 
