@@ -32,6 +32,21 @@ A Learning article is the record of something Addy has learned, so it starts as 
 
 Briefings and morning briefings report on recent developments and don't need a conversation first, unless Addy asks for one.
 
+## Linked files
+
+Some information lives in more than one place, each copy for a different job. When one changes, change the others in the same pull request. Added on 24 December 2026 at Addy's request.
+
+| Information | Where it lives | Checked by the build |
+|---|---|---|
+| Topics | `site/_data/topics.yml` (what the site shows), [topics.md](topics.md) (what belongs in each), `site/pages/topics/<id>.md`, the Landscape page | Yes |
+| Article types | `site/_data/types.yml`, the table in [structure.md](structure.md), `review_days` in `_config.yml`, the type's page in `site/pages/` | Yes |
+| Topics and types used by articles | each post's front matter, against the lists above | Yes |
+| Morning briefing layout | [structure.md](structure.md) and [templates/morning.md](templates/morning.md) | No, check by hand |
+| How the daily run works | [automation.md](automation.md), Addy's preferences below, and the scheduled run's prompt in the project | No, check by hand |
+| What the site contains | the top-level `README.md` "What's where" table and the actual folders | No, check by hand |
+
+The build runs `.github/scripts/check-sync.rb`; if it finds a mismatch the build fails and nothing merges until both copies agree.
+
 ## The reader
 
 The reader is Addy: technical and strategic, short on time, and reading to both learn and stay current. Write for someone who will act on what they read and who will notice hand-waving.
