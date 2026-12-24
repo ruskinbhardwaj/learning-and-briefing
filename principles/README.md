@@ -35,3 +35,13 @@ Briefings and morning briefings report on recent developments and don't need a c
 ## The reader
 
 The reader is Addy: technical and strategic, short on time, and reading to both learn and stay current. Write for someone who will act on what they read and who will notice hand-waving.
+
+Addy's standing preferences (recorded 24 December 2026; the dates show when each was set):
+
+- **Visual learner.** Use diagrams wherever they help: one small diagram per morning-briefing item, and as many as a learning article needs (see [writing.md](writing.md)).
+- **Reads on the website, runs no commands.** Articles are Markdown files published to the site; Addy never needs a terminal to read, request or comment.
+- **Topics.** The six topics in [topics.md](topics.md), chosen in October 2026, read with a UK-first, then Europe, focus (24 December 2026).
+- **Leave out US domestic news** unless it affects the wider world (24 December 2026).
+- **UK and European innovation grants** in every morning briefing (24 December 2026).
+- **Morning briefings every day, weekends included** (20 December 2026), about double the original length (24 December 2026), merged without manual review once the build passes (17 December 2026). See [automation.md](automation.md).
+- **Fact-based.** Every fact backed by two sources, per [editorial.md](editorial.md).

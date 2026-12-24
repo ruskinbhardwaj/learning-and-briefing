@@ -32,7 +32,7 @@ Readers must be able to tell these apart at a glance:
 ## Format
 
 - Lists for parallel items, tables for comparisons across more than two dimensions.
-- At most one diagram per article, and only when it shows a mechanism prose can't. Use an image or inline SVG with alt text.
+- Addy is a visual learner, so use diagrams generously: one small diagram per morning-briefing item (a fenced text diagram is fine), and in other articles as many as help show a mechanism, flow or comparison. Larger diagrams can be an image or inline SVG with alt text. (Until 24 December 2026 this said "at most one diagram per article", which the briefings had already outgrown.)
 - Link to sources inline at the claim, and list them in front matter `sources`.
 - Quotes are short, verbatim and linked.
 - British or American spelling is fine; be consistent within an article.
