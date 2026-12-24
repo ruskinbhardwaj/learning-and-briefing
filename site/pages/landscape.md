@@ -1,7 +1,7 @@
 ---
 title: Landscape
 permalink: /landscape/
-last_reviewed: 2026-10-13
+last_reviewed: 2026-12-24
 ---
 # Landscape
 
@@ -13,6 +13,10 @@ How the topics fit together. This page is the map; articles are the territory. I
   <div class="layer layer-cross">
     <h3><a href="{{ '/topics/geopolitics/' | relative_url }}">Geopolitics</a></h3>
     <p>Cuts across every layer: who may build, buy, ship and run what, and where.</p>
+  </div>
+  <div class="layer layer-cross">
+    <h3><a href="{{ '/topics/uk-and-europe/' | relative_url }}">UK &amp; Europe</a></h3>
+    <p>The regional lens on every layer: what the UK, then Europe, is doing, building and funding.</p>
   </div>
   <div class="layer">
     <h3><a href="{{ '/topics/humans-and-ai/' | relative_url }}">Humans &amp; AI</a></h3>
@@ -43,4 +47,5 @@ How the topics fit together. This page is the map; articles are the territory. I
 - **Products & companies:** What is shipping, who is winning which layer, and where do the flywheels sit?
 - **Geopolitics:** How do export controls, sovereignty pushes and regulation reshape who can build what?
 - **Enabling tech:** Where are the bottlenecks (chips, power, sites, capital) and what could loosen them?
+- **UK & Europe:** What are the UK and Europe doing, building and funding, and where do they lead or lag?
 - **Humans & AI:** How is AI changing how mathematics and science are done, and what role are people likely to play alongside it?
