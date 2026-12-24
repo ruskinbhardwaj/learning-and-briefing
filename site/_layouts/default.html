@@ -12,12 +12,14 @@
     <div class="wrap">
       <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
       <nav>
-        <a href="{{ '/landscape/' | relative_url }}">Landscape</a>
-        <a href="{{ '/morning/' | relative_url }}">Morning</a>
-        <a href="{{ '/briefings/' | relative_url }}">Briefings</a>
-        <a href="{{ '/learning/' | relative_url }}">Learning</a>
+        {%- for t in site.data.types reversed %}
+        {%- assign n = site.posts | where: "type", t.id | size %}
+        {%- if n > 0 %}
+        <a href="{{ t.page | relative_url }}">{{ t.plural }}</a>
+        {%- endif %}
+        {%- endfor %}
         <a href="{{ '/topics/' | relative_url }}">Topics</a>
-        <a href="{{ '/archive/' | relative_url }}">Archive</a>
+        <a href="{{ '/landscape/' | relative_url }}">Landscape</a>
       </nav>
     </div>
   </header>

@@ -10,7 +10,7 @@ Dated learning articles and briefings on autonomous software delivery, AI-native
 |---|---|
 | [`_posts/`](_posts/) | **The articles**, named `YYYY-MM-DD-slug.md`, newest at the bottom |
 | [`principles/`](principles/) | The rules every article follows: writing, editorial, structure, topics, feedback, automation, templates |
-| [`site/`](site/) | Everything that turns the articles into the website: pages (home, archive, topics, landscape), layouts, styles, topic and type lists |
+| [`site/`](site/) | Everything that turns the articles into the website: pages (home, topics, landscape), layouts, styles, topic and type lists |
 | `.github/` | Feedback forms and the workflow that builds and publishes the site |
 | `_config.yml` | Site settings (has to stay at the top level) |
 

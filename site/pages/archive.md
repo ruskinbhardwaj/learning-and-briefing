@@ -1,16 +1,11 @@
 ---
 title: Archive
 permalink: /archive/
+sitemap: false
 ---
-# Archive
-
-Every article, by year and month.
-
-{% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
-{% if years.size == 0 %}<p class="empty">Nothing published yet.</p>{% endif %}
-{% for year in years %}
-<section class="year">
-<h2 class="year-heading">{{ year.name }}</h2>
-{% include article-list.html posts=year.items %}
-</section>
-{% endfor %}
+{%- comment -%}
+The home page already lists every article by month, so the archive was a
+duplicate. This page stays so old links keep working, and sends readers home.
+{%- endcomment -%}
+<meta http-equiv="refresh" content="0; url={{ '/' | relative_url }}">
+<p>Every article is listed by month on the <a href="{{ '/' | relative_url }}">home page</a>.</p>
