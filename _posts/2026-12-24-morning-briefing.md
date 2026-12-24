@@ -1,7 +1,7 @@
 ---
 title: "Morning briefing: 24 December 2026"
 type: morning
-topics: [geopolitics, autonomous-sdlc, ai-native-operating-models, enabling-tech, humans-and-ai, products-and-companies]
+topics: [geopolitics, uk-and-europe, autonomous-sdlc, ai-native-operating-models, enabling-tech, humans-and-ai, products-and-companies]
 summary: >-
   President Trump signalled he is leaning towards vetoing the chip-export bill,
   and China threatened countermeasures. An outside audit found Anthropic's agents
@@ -161,6 +161,8 @@ sources:
     date: 2026-12-24
 faq: []
 updates:
+  - date: 2026-12-24
+    note: "Tagged with the new UK & Europe topic."
   - date: 2026-12-24
     note: "Rewritten at Addy's request: about double the length, a UK focus, and a new section on open UK and European grants. Added the METR audit of Anthropic, OpenAI's safety-case rule, the PyMilvus hijack, the IACR statement, four UK items, Israel's Nebius deal, SAP and Pigment, Meta's Muse Network and Figure's robot fleet. Removed the White House AI memo and the Kaiser nurses' strike, which are US domestic news (Addy asked to leave those out unless they affect the wider world)."
 ---

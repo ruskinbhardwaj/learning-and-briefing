@@ -55,6 +55,13 @@ AI's impact on fields like mathematics and science, and the roles people are lik
 - Key questions: How are discovery and proof changing? Which human skills gain value and which lose it? What do practitioners in the field say?
 - Separate evidence (results, studies) from forecasts, and label forecasts as such.
 
+## UK & Europe (`uk-and-europe`)
+
+Added on 24 December 2026 at Addy's request. A regional lens across the other six topics rather than a subject of its own; see "Geographic focus" above.
+
+- Key questions: What is the UK government doing about AI and its infrastructure? Which UK and European companies are building what? What funding is open to UK and European teams?
+- Belongs: UK and European policy, companies, infrastructure and grants. Tag any article or briefing with UK or European items with it as well as its subject topic.
+
 ## Adding or changing a topic
 
 1. Add an entry to `site/_data/topics.yml` (`id`, `name`, `summary`).

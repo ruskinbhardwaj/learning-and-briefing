@@ -4,7 +4,7 @@ These files are the rules for every article on this site. Whoever writes or edit
 
 | File | Covers |
 |---|---|
-| [topics.md](topics.md) | The six topics, what belongs in each, and how to add one |
+| [topics.md](topics.md) | The topics, what belongs in each, and how to add one |
 | [structure.md](structure.md) | Article types, file naming, front matter, and the section templates |
 | [writing.md](writing.md) | Voice, clarity, length and formatting |
 | [editorial.md](editorial.md) | Sourcing, accuracy, dating, neutrality, corrections and staleness |
@@ -40,7 +40,7 @@ Addy's standing preferences (recorded 24 December 2026; the dates show when each
 
 - **Visual learner.** Use diagrams wherever they help: one small diagram per morning-briefing item, and as many as a learning article needs (see [writing.md](writing.md)).
 - **Reads on the website, runs no commands.** Articles are Markdown files published to the site; Addy never needs a terminal to read, request or comment.
-- **Topics.** The six topics in [topics.md](topics.md), chosen in October 2026, read with a UK-first, then Europe, focus (24 December 2026).
+- **Topics.** The six subject topics in [topics.md](topics.md), chosen in October 2026, plus a UK & Europe topic (24 December 2026) for the UK-first, then Europe, focus.
 - **Leave out US domestic news** unless it affects the wider world (24 December 2026).
 - **UK and European innovation grants** in every morning briefing (24 December 2026).
 - **Morning briefings every day, weekends included** (20 December 2026), about double the original length (24 December 2026), merged without manual review once the build passes (17 December 2026). See [automation.md](automation.md).
