@@ -8,11 +8,12 @@ Runs every morning, weekends included (weekdays only until 20 December 2026, whe
 
 1. Reads `principles/` and the last five morning briefings, so it doesn't repeat items.
 2. Searches for developments since the previous morning briefing across all six topics in [topics.md](topics.md), using primary sources where possible.
-3. Picks three to seven items that pass the editorial bar, most important first. A quiet day gets a short briefing; it never pads.
-4. Writes `_posts/YYYY-MM-DD-morning-briefing.md` from [templates/morning.md](templates/morning.md).
-5. Runs the pre-publish checklist in [editorial.md](editorial.md) and builds the site.
-6. Opens a pull request titled "Morning briefing: D Month YYYY", assigned to Addy, and merges it into `main` once the build check passes, which publishes it to the site. If the build fails, it fixes the cause and pushes again; it never merges a red build. Addy reads the briefing on the site and sends edits or questions per [feedback.md](feedback.md). (Changed on 17 December 2026 at Addy's request; until then each briefing waited for Addy to merge it.)
-7. Notes any item that deserves its own Briefing as an `article-request` issue.
+3. Applies the geographic focus in [topics.md](topics.md): includes UK items, leaves out US domestic news that doesn't affect the wider world, and checks the official UK and EU funding portals to update the grants table.
+4. Picks ten to sixteen items that pass the editorial bar, most important first, aiming for a spread across all six topics and at least three UK items (three to seven until 24 December 2026, when Addy asked for about double the volume). A quiet day gets a shorter briefing that says so; it never pads.
+5. Writes `_posts/YYYY-MM-DD-morning-briefing.md` from [templates/morning.md](templates/morning.md).
+6. Runs the pre-publish checklist in [editorial.md](editorial.md) and builds the site.
+7. Opens a pull request titled "Morning briefing: D Month YYYY", assigned to Addy, and merges it into `main` once the build check passes, which publishes it to the site. If the build fails, it fixes the cause and pushes again; it never merges a red build. Addy reads the briefing on the site and sends edits or questions per [feedback.md](feedback.md). (Changed on 17 December 2026 at Addy's request; until then each briefing waited for Addy to merge it.)
+8. Notes any item that deserves its own Briefing as an `article-request` issue.
 
 ## Other runs
 

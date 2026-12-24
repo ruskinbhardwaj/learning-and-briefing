@@ -26,6 +26,12 @@ Two to four sentences: what happened, and so what. [Source](url)
 
 ...
 
+## UK and Europe: grants open now
+
+| Programme | Funder | What it pays | Who can apply | Closes |
+|---|---|---|---|---|
+| [Name](official-url) | Innovate UK | £… | … | D Mon YYYY |
+
 ## On the radar
 
 - **D Month:** upcoming date or decision, and why it matters.

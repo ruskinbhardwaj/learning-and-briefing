@@ -4,6 +4,14 @@ Every article has one **primary** topic (listed first in `topics:`) and up to tw
 
 The [Landscape](../site/pages/landscape.md) page shows how the topics stack together. When an article changes the picture, update the Landscape page in the same pull request.
 
+## Geographic focus
+
+Added on 24 December 2026 at Addy's request.
+
+- **UK first, then Europe.** Every topic is read with a UK lens: UK policy, companies, infrastructure and funding get regular coverage, and European developments that affect UK readers come next. UK items are labelled `· UK` after the topic name in morning briefings.
+- **US domestic news only when it reaches the world.** Leave out US internal politics, regulation, lawsuits and labour disputes unless they change what other countries or global companies can do (export controls, rules that bind global labs, market moves). The same test applies to other countries' domestic news.
+- **Grants and funding.** Track innovation grants open or newly announced in the UK and Europe for AI, chips, robotics, energy, datacentres and deep tech: funder, amount, who can apply and closing date, linked to the official call.
+
 ## Autonomous SDLC (`autonomous-sdlc`)
 
 AI agents across the software lifecycle: requirements and planning, coding, code review, testing, security, deployment, operations and incident response.
