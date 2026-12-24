@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | Learning | `learning` | Evergreen explainer: how something works and why it matters | 1,500–3,000 words | 365 days |
 | Briefing | `briefing` | One recent development in depth: what happened, why it matters, what to watch | 600–1,200 words | 90 days |
-| Morning briefing | `morning` | Daily roundup of what changed across all topics in the last 24 hours | 400–800 words, 3–7 items | 7 days |
+| Morning briefing | `morning` | Daily roundup of what changed across all topics in the last 24 hours | 2,000–3,500 words, 8–14 items | 7 days |
 
 Review windows are set in `_config.yml` (`review_days`). An article can override with its own `review_days` when it is clearly faster or slower moving than its type.
 
@@ -72,7 +72,7 @@ Copy-ready versions are in [templates/](templates/).
 ### Morning briefing
 
 1. **Today in one line**: the single most important development.
-2. **Items**: three to seven, most important first. Each item is a bold headline, two to four sentences (what, so what), the topic, and a source link. Items with nothing new are left out; a quiet day gets a short briefing, not padding.
-3. **On the radar**: optional, up to three upcoming dates or decisions worth knowing about.
+2. **Items**: eight to fourteen, most important first (three to seven until 24 December 2026, when Addy asked for about double the volume). Each item is a bold headline, two to four sentences (what, so what), the topic, and a source link. The extra volume comes from covering more developments, still held to the two-source rule in [editorial.md](editorial.md), not from longer items. Items with nothing new are left out; on a quiet day the briefing says so and stays shorter rather than padding.
+3. **On the radar**: optional, up to five upcoming dates or decisions worth knowing about.
 
 A morning item that deserves more than four sentences becomes a candidate for its own Briefing; note it under "On the radar" or open an article request.
