@@ -139,8 +139,12 @@ faq:
     date: 2026-12-24
 updates:
   - date: 2026-12-26
+    note: "Added a note at the top saying the article comes from a conversation between Addy and Claude, and what the references to Addy mean."
+  - date: 2026-12-26
     note: "Added a diagram of ADK as first pitched, with the model deciding every step, so the change to workflow graphs is visible."
 ---
+
+> **How this article was made.** This article is the output of a conversation between Addy and Claude on this topic. Addy asked the questions and set the lens: judge each standard by how it meets the existing, brownfield world of APIs, CLIs, service accounts and processes, the way REST beat SOAP. Claude researched the sources, wrote it up and drew the diagrams. Where the text refers to "discussion with Addy" or Addy's questions, it is that conversation; those parts, and the "A realistic design" section, are analysis, not sourced fact.
 
 A model on its own takes text in and gives text out. Everything that lets it act, remember, work with other agents, show a screen or pay is a wrapper around it, and since November 2024 the seams of that wrapper have been turning into open protocols. This article explains each one as it was designed, then what adoption showed, what got dropped, and how to adopt it in a company that already has APIs, CLIs and service accounts without over-engineering. An [interactive version](https://claude.ai/artifact/7kwBjbyjMJzRxCGgbZZMRA) has the same content with a question box.
 
